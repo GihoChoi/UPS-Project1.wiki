@@ -11,6 +11,8 @@ Diagram image
 
 ![https://drive.google.com/drive/u/0/folders/1B5gD0_smN42i1PkQCwz04LHTkOMjmQQA]
 (https://drive.google.com/drive/u/0/folders/1B5gD0_smN42i1PkQCwz04LHTkOMjmQQA)
+![/Users/gihochoi/Desktop/EnginerringSampleUPS.mp4](and)
+
 
 # 
 Part Lists
