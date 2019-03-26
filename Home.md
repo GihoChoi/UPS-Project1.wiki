@@ -1,11 +1,17 @@
 Welcome to the UPS-Project1 wiki!
 
     Uninterruptible Power Supply (UPS) system is a device that regulate the supply of power to computers and peripherals limits the case where the voltage of the electric circuit is cut off or suddenly goes up or down.
+
+#
+Specifications
+
+
 # 
 Diagram image
 
 ![](/Users/gihochoi/Desktop/Vetter Block Diagram.jpg)
 ![](https://drive.google.com/drive/u/0/folders/1B5gD0_smN42i1PkQCwz04LHTkOMjmQQA)
+
 
 # 
 Part Lists
