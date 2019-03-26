@@ -10,6 +10,7 @@ Specifications
 Diagram image
 
 ![](/Users/gihochoi/Desktop/Vetter Block Diagram.jpg)
+
 ![](https://drive.google.com/drive/u/0/folders/1B5gD0_smN42i1PkQCwz04LHTkOMjmQQA)
 
 
@@ -47,10 +48,13 @@ Part Lists
 #
 Budgets
 
-![https://drive.google.com/drive/u/0/folders/1dZMFQ8HLglwdB2Z9V_gw967kNORZQXeN](https://drive.google.com/drive/u/0/folders/1dZMFQ8HLglwdB2Z9V_gw967kNORZQXeN)
+![https://drive.google.com/drive/u/0/folders/1dZMFQ8HLglwdB2Z9V_gw967kNORZQXeN]
+
+(https://drive.google.com/drive/u/0/folders/1dZMFQ8HLglwdB2Z9V_gw967kNORZQXeN)
 
 # 
 A 3D Sample Video
 
 /Users/gihochoi/Downloads/EnginerringSampleUPS.mp4
+
 ![](https://drive.google.com/drive/u/0/shared-with-me)
