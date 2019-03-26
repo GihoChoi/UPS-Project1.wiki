@@ -53,6 +53,3 @@ Budgets
 # 
 A 3D Sample Video
 
-/Users/gihochoi/Downloads/EnginerringSampleUPS.mp4
-
-![](https://drive.google.com/drive/u/0/shared-with-me)
