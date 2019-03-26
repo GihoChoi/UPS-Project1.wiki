@@ -38,5 +38,6 @@ Part Lists
 - Waterproof Sensor (Ds18b20) 
 
 # 
+Sample 3D Video
 
 /Users/gihochoi/Downloads/EnginerringSampleUPS.mp4
