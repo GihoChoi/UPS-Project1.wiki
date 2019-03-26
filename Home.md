@@ -3,6 +3,7 @@ Welcome to the UPS-Project1 wiki!
     Uninterruptible Power Supply (UPS) system is a device that regulate the supply of power to computers and peripherals limits the case where the voltage of the electric circuit is cut off or suddenly goes up or down.
 # 
 Diagram image
+
 ![](/Users/gihochoi/Desktop/Vetter Block Diagram.jpg)
 
 # 
@@ -35,5 +36,7 @@ Part Lists
 - OLED
 - TEMP. Sensor
 - Waterproof Sensor (Ds18b20) 
+
+# 
 
 /Users/gihochoi/Downloads/EnginerringSampleUPS.mp4
