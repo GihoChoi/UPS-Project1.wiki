@@ -5,6 +5,7 @@ Welcome to the UPS-Project1 wiki!
 Diagram image
 
 ![](/Users/gihochoi/Desktop/Vetter Block Diagram.jpg)
+![](https://drive.google.com/drive/u/0/folders/1B5gD0_smN42i1PkQCwz04LHTkOMjmQQA)
 
 # 
 Part Lists
